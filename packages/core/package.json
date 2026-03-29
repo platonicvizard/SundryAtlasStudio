@@ -1,0 +1,16 @@
+{
+  "name": "@appwalk/core",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "firebase-admin": "^13.5.0",
+    "playwright": "^1.55.1",
+    "ts-morph": "^25.0.1",
+    "zod": "^4.1.11"
+  }
+}

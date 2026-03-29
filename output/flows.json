@@ -1,0 +1,66 @@
+{
+  "flow.auth": {
+    "id": "flow.auth",
+    "name": "auth",
+    "narrationVariants": [
+      "qa",
+      "demo",
+      "onboarding"
+    ],
+    "orderedScreenIds": [
+      "screen.auth.login"
+    ],
+    "status": "local-only",
+    "transitionIds": []
+  },
+  "flow.dashboard": {
+    "id": "flow.dashboard",
+    "name": "dashboard",
+    "narrationVariants": [
+      "qa",
+      "demo",
+      "onboarding"
+    ],
+    "orderedScreenIds": [
+      "screen.dashboard"
+    ],
+    "status": "local-only",
+    "transitionIds": [
+      "transition.dashboard.settings.1",
+      "transition.dashboard.auth.login.2"
+    ]
+  },
+  "flow.home": {
+    "id": "flow.home",
+    "name": "home",
+    "narrationVariants": [
+      "qa",
+      "demo",
+      "onboarding"
+    ],
+    "orderedScreenIds": [
+      "screen.home"
+    ],
+    "status": "local-only",
+    "transitionIds": [
+      "transition.home.auth.login.1",
+      "transition.home.dashboard.2"
+    ]
+  },
+  "flow.settings": {
+    "id": "flow.settings",
+    "name": "Settings",
+    "narrationVariants": [
+      "qa",
+      "demo",
+      "onboarding"
+    ],
+    "orderedScreenIds": [
+      "screen.settings"
+    ],
+    "status": "local-only",
+    "transitionIds": [
+      "transition.settings.dashboard.1"
+    ]
+  }
+}

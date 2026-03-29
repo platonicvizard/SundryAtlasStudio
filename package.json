@@ -1,0 +1,21 @@
+{
+  "name": "appwalk-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json",
+    "clean": "rimraf packages/*/dist output/builds",
+    "test": "vitest run",
+    "typecheck": "tsc -b tsconfig.json --pretty false",
+    "smoke": "node packages/cli/dist/index.js scan --target ./fixtures/demo-app --build-id build_smoke && node packages/cli/dist/index.js capture --target ./fixtures/demo-app --build-id build_smoke && node packages/cli/dist/index.js narrate --target ./fixtures/demo-app --build-id build_smoke && node packages/cli/dist/index.js export --target ./fixtures/demo-app --build-id build_smoke"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

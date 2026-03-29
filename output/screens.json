@@ -1,0 +1,133 @@
+{
+  "screen.auth.login": {
+    "actionIds": [
+      "action.auth.login.submit.credentials",
+      "action.auth.login.need.help"
+    ],
+    "bottomSheetIds": [],
+    "componentPath": "app/auth/login.tsx",
+    "ctaLabels": [
+      "Submit credentials",
+      "Need help"
+    ],
+    "deepLinks": [],
+    "detectedFrom": "file-system-route",
+    "dialogIds": [],
+    "formIds": [
+      "state.auth.login.primary",
+      "state.auth.login.inputs"
+    ],
+    "id": "screen.auth.login",
+    "platformSupport": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "route": "/auth/login",
+    "sourceHash": "7f10f713ecb2c3041872b8792c2c8c3573463e870fbc27c9ae7fb87e654b0dc3",
+    "stateIds": [
+      "state.auth.login.default",
+      "state.auth.login.primary",
+      "state.auth.login.inputs"
+    ],
+    "status": "local-only",
+    "title": "Auth Login",
+    "transitionIds": [],
+    "validationSchemas": [
+      "loginSchema"
+    ]
+  },
+  "screen.dashboard": {
+    "actionIds": [
+      "action.dashboard.review.positions",
+      "action.dashboard.open.activity.modal"
+    ],
+    "bottomSheetIds": [],
+    "componentPath": "app/dashboard.tsx",
+    "ctaLabels": [
+      "Review positions",
+      "Open activity modal"
+    ],
+    "deepLinks": [],
+    "detectedFrom": "file-system-route",
+    "dialogIds": [],
+    "formIds": [],
+    "id": "screen.dashboard",
+    "platformSupport": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "route": "/dashboard",
+    "sourceHash": "5ca706ae0609c5e625040d55c8b1e49f5e5dc80cccfaca9e588a2bb6b4e77d80",
+    "stateIds": [
+      "state.dashboard.default"
+    ],
+    "status": "local-only",
+    "title": "Dashboard",
+    "transitionIds": [
+      "transition.dashboard.settings.1",
+      "transition.dashboard.auth.login.2"
+    ],
+    "validationSchemas": []
+  },
+  "screen.home": {
+    "actionIds": [
+      "action.home.open.dashboard"
+    ],
+    "bottomSheetIds": [],
+    "componentPath": "app/index.tsx",
+    "ctaLabels": [
+      "Open dashboard"
+    ],
+    "deepLinks": [],
+    "detectedFrom": "file-system-route",
+    "dialogIds": [],
+    "formIds": [],
+    "id": "screen.home",
+    "platformSupport": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "route": "/",
+    "sourceHash": "a208d64fe2b125fb4457ae8eda9c9c50ed76d57cc94787b5b98978394d7c2d72",
+    "stateIds": [
+      "state.home.default"
+    ],
+    "status": "local-only",
+    "title": "Home",
+    "transitionIds": [
+      "transition.home.auth.login.1",
+      "transition.home.dashboard.2"
+    ],
+    "validationSchemas": []
+  },
+  "screen.settings": {
+    "actionIds": [],
+    "bottomSheetIds": [],
+    "componentPath": "src/screens/SettingsScreen.tsx",
+    "ctaLabels": [],
+    "deepLinks": [],
+    "detectedFrom": "screen-folder",
+    "dialogIds": [],
+    "formIds": [],
+    "id": "screen.settings",
+    "platformSupport": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "route": "/Settings",
+    "sourceHash": "4f4cd5eee8c418f1cfd3bd1c848d5c02f92fd1211f018456628e71b701b2e832",
+    "stateIds": [
+      "state.settings.default"
+    ],
+    "status": "local-only",
+    "title": "Settings",
+    "transitionIds": [
+      "transition.settings.dashboard.1"
+    ],
+    "validationSchemas": []
+  }
+}

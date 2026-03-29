@@ -1,0 +1,806 @@
+{
+  "asset.audio.demo.screen.auth.login": {
+    "buildId": "build_verify",
+    "hash": "0b15f409e5a39ca4b611da4a525c86aba2a733a5d54627542d05927a42a3164c",
+    "id": "asset.audio.demo.screen.auth.login",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.demo.screen.auth.login.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "demo"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.demo.screen.dashboard": {
+    "buildId": "build_verify",
+    "hash": "5403319c08fdd604d317e54b172b1f1fc883e7df64f5500657394f4a4ec60ccd",
+    "id": "asset.audio.demo.screen.dashboard",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.demo.screen.dashboard.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "demo"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.demo.screen.home": {
+    "buildId": "build_verify",
+    "hash": "c360dba3e99e14ecbd6b77af7b3867e0b1dfd0766f2958507ebfe3c9b92ce441",
+    "id": "asset.audio.demo.screen.home",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.demo.screen.home.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "demo"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.demo.screen.settings": {
+    "buildId": "build_verify",
+    "hash": "6f3801113dd2d8659438035a2467b9bdf65a0f69620681fe9558e2c0f8577469",
+    "id": "asset.audio.demo.screen.settings",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.demo.screen.settings.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "demo"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.onboarding.screen.auth.login": {
+    "buildId": "build_verify",
+    "hash": "2e12c974a0ca367c1963dfd6d5c405da458758e0c76011e1aa14fd54c966e30c",
+    "id": "asset.audio.onboarding.screen.auth.login",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.onboarding.screen.auth.login.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "onboarding"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.onboarding.screen.dashboard": {
+    "buildId": "build_verify",
+    "hash": "09eb8dfad6b384a14a874e41d25d8f8f12754767c04c72afe9febf352b0ae633",
+    "id": "asset.audio.onboarding.screen.dashboard",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.onboarding.screen.dashboard.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "onboarding"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.onboarding.screen.home": {
+    "buildId": "build_verify",
+    "hash": "577908470fa7871f8fe9c174f4b4748fb5628394c65fbad7ede0b3333b939e99",
+    "id": "asset.audio.onboarding.screen.home",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.onboarding.screen.home.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "onboarding"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.onboarding.screen.settings": {
+    "buildId": "build_verify",
+    "hash": "93de2ee550b80953b2ace243c2a87d7ce5c14126c420258391ee64c5aec86699",
+    "id": "asset.audio.onboarding.screen.settings",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.onboarding.screen.settings.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "onboarding"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.qa.screen.auth.login": {
+    "buildId": "build_verify",
+    "hash": "726637688e43d5440d90c99bc6b963587a7604600929977dfb0846f7932f026c",
+    "id": "asset.audio.qa.screen.auth.login",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.qa.screen.auth.login.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "qa"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.qa.screen.dashboard": {
+    "buildId": "build_verify",
+    "hash": "a0b5902dc90ae7556eecec59f56dce3703596809bea94d61429917f4e66168fa",
+    "id": "asset.audio.qa.screen.dashboard",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.qa.screen.dashboard.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "qa"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.qa.screen.home": {
+    "buildId": "build_verify",
+    "hash": "91e6dff146fd1601d80891e224b3e47ddfd067f674e0271c54bf62420979de62",
+    "id": "asset.audio.qa.screen.home",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.qa.screen.home.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "qa"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.audio.qa.screen.settings": {
+    "buildId": "build_verify",
+    "hash": "a0331583bd808fb73b4bb9a4c8496d2a73016d1060bebde533c8c0303a4b371c",
+    "id": "asset.audio.qa.screen.settings",
+    "kind": "audio",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/audio/asset.audio.qa.screen.settings.aiff",
+    "metadata": {
+      "platform": "web",
+      "resolution": "audio",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "qa"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.auth.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "6c0947a836babe34723842133aeb4936f9361e1e217fc84d6a98b0b71cc06123",
+    "id": "asset.clip.flow.auth.android",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.auth.android.mp4",
+    "metadata": {
+      "flowId": "flow.auth",
+      "platform": "android",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.auth.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "6c0947a836babe34723842133aeb4936f9361e1e217fc84d6a98b0b71cc06123",
+    "id": "asset.clip.flow.auth.ios",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.auth.ios.mp4",
+    "metadata": {
+      "flowId": "flow.auth",
+      "platform": "ios",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.auth.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "3fbc8eed8e9eb5dee95aa501277a68a434574f0403bf7b42318ba1dc6c7b0490",
+    "id": "asset.clip.flow.auth.web",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.auth.web.mp4",
+    "metadata": {
+      "flowId": "flow.auth",
+      "platform": "web",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.dashboard.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "8f5db10b201134245c8dbdfca7f9ff01c09aeabc3b12279a27438cf97710860c",
+    "id": "asset.clip.flow.dashboard.android",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.dashboard.android.mp4",
+    "metadata": {
+      "flowId": "flow.dashboard",
+      "platform": "android",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.dashboard.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "8f5db10b201134245c8dbdfca7f9ff01c09aeabc3b12279a27438cf97710860c",
+    "id": "asset.clip.flow.dashboard.ios",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.dashboard.ios.mp4",
+    "metadata": {
+      "flowId": "flow.dashboard",
+      "platform": "ios",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.dashboard.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "0719bb854295c70583bf42c98cf9b4f129457b6ca8ff28dc9191295f071994dd",
+    "id": "asset.clip.flow.dashboard.web",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.dashboard.web.mp4",
+    "metadata": {
+      "flowId": "flow.dashboard",
+      "platform": "web",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.home.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "7a27b469b291453d8719f3dd2f1ff23eb8af1babf03df5a691f6de20d84ff27c",
+    "id": "asset.clip.flow.home.android",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.home.android.mp4",
+    "metadata": {
+      "flowId": "flow.home",
+      "platform": "android",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.home.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "7a27b469b291453d8719f3dd2f1ff23eb8af1babf03df5a691f6de20d84ff27c",
+    "id": "asset.clip.flow.home.ios",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.home.ios.mp4",
+    "metadata": {
+      "flowId": "flow.home",
+      "platform": "ios",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.home.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "2cb720eddc2d975764ecbc1fc115a5050978419c0607b1a6defc7c30ca2f19a6",
+    "id": "asset.clip.flow.home.web",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.home.web.mp4",
+    "metadata": {
+      "flowId": "flow.home",
+      "platform": "web",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.settings.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "e24a46475488620efd3eb1ea1e6b9b0ef2cb40ce40e2efee0071e6b8d415a725",
+    "id": "asset.clip.flow.settings.android",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.settings.android.mp4",
+    "metadata": {
+      "flowId": "flow.settings",
+      "platform": "android",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.settings.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "e24a46475488620efd3eb1ea1e6b9b0ef2cb40ce40e2efee0071e6b8d415a725",
+    "id": "asset.clip.flow.settings.ios",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.settings.ios.mp4",
+    "metadata": {
+      "flowId": "flow.settings",
+      "platform": "ios",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.clip.flow.settings.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "997afe766e6b4e7fb2b94ab6c7c5a75eba14d3f7cd0a594824c54fb752f82ef2",
+    "id": "asset.clip.flow.settings.web",
+    "kind": "clip",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/clips/flow.settings.web.mp4",
+    "metadata": {
+      "flowId": "flow.settings",
+      "platform": "web",
+      "resolution": "1280x720",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.auth.login.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "b71cb53d037c817bd1c55663ec2d07685c153367987cd5ff5ead12a964d645f9",
+    "id": "asset.screenshot.screen.auth.login.android",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.auth.login.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.auth.login.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "b71cb53d037c817bd1c55663ec2d07685c153367987cd5ff5ead12a964d645f9",
+    "id": "asset.screenshot.screen.auth.login.ios",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.auth.login.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.auth.login.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "d2ab6a17e057b02ca50e31bbe7f024e83f2f9d075caf3734b11fe8196e81a91f",
+    "id": "asset.screenshot.screen.auth.login.web",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.auth.login.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.dashboard.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "c5ddfbe99cc0eb624cef63bc2f6b66d9d4e9ccd30fc604466545e5dfdae7b36a",
+    "id": "asset.screenshot.screen.dashboard.android",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.dashboard.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.dashboard.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "c5ddfbe99cc0eb624cef63bc2f6b66d9d4e9ccd30fc604466545e5dfdae7b36a",
+    "id": "asset.screenshot.screen.dashboard.ios",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.dashboard.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.dashboard.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9d7a912bdebe86ff7e148055c96c1385bfbe5155a821b60e7c2dc8dad4d3ae42",
+    "id": "asset.screenshot.screen.dashboard.web",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.dashboard.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.home.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "a93db9edc5115e8a017d3a98ea2629fc845ae5ec51012d17cb2ea050ebb3fcfd",
+    "id": "asset.screenshot.screen.home.android",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.home.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.home.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "a93db9edc5115e8a017d3a98ea2629fc845ae5ec51012d17cb2ea050ebb3fcfd",
+    "id": "asset.screenshot.screen.home.ios",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.home.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.home.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "297b6cc1a121ede7f1b4dcd20cf8f1176c21dfce0c79dc803fbe12ea581352f8",
+    "id": "asset.screenshot.screen.home.web",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.home.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.settings.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9a2bbd45976d81e84e9e59f054b4e6f6348ad0659d7925db20fb6affa9dbd0d8",
+    "id": "asset.screenshot.screen.settings.android",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.settings.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.settings.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9a2bbd45976d81e84e9e59f054b4e6f6348ad0659d7925db20fb6affa9dbd0d8",
+    "id": "asset.screenshot.screen.settings.ios",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.settings.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.screenshot.screen.settings.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "498b50e54899c0bc805eaf76376e6336e5040afc5819632cce69e55801c37846",
+    "id": "asset.screenshot.screen.settings.web",
+    "kind": "screenshot",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/screens/screen.settings.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.auth.login.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "b71cb53d037c817bd1c55663ec2d07685c153367987cd5ff5ead12a964d645f9",
+    "id": "asset.thumbnail.screen.auth.login.android",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.auth.login.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.auth.login.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "b71cb53d037c817bd1c55663ec2d07685c153367987cd5ff5ead12a964d645f9",
+    "id": "asset.thumbnail.screen.auth.login.ios",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.auth.login.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.auth.login.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "d2ab6a17e057b02ca50e31bbe7f024e83f2f9d075caf3734b11fe8196e81a91f",
+    "id": "asset.thumbnail.screen.auth.login.web",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.auth.login.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.auth.login",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.dashboard.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "c5ddfbe99cc0eb624cef63bc2f6b66d9d4e9ccd30fc604466545e5dfdae7b36a",
+    "id": "asset.thumbnail.screen.dashboard.android",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.dashboard.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.dashboard.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "c5ddfbe99cc0eb624cef63bc2f6b66d9d4e9ccd30fc604466545e5dfdae7b36a",
+    "id": "asset.thumbnail.screen.dashboard.ios",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.dashboard.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.dashboard.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9d7a912bdebe86ff7e148055c96c1385bfbe5155a821b60e7c2dc8dad4d3ae42",
+    "id": "asset.thumbnail.screen.dashboard.web",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.dashboard.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.dashboard",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.home.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "a93db9edc5115e8a017d3a98ea2629fc845ae5ec51012d17cb2ea050ebb3fcfd",
+    "id": "asset.thumbnail.screen.home.android",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.home.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.home.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "a93db9edc5115e8a017d3a98ea2629fc845ae5ec51012d17cb2ea050ebb3fcfd",
+    "id": "asset.thumbnail.screen.home.ios",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.home.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.home.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "297b6cc1a121ede7f1b4dcd20cf8f1176c21dfce0c79dc803fbe12ea581352f8",
+    "id": "asset.thumbnail.screen.home.web",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.home.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.home",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.settings.android": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9a2bbd45976d81e84e9e59f054b4e6f6348ad0659d7925db20fb6affa9dbd0d8",
+    "id": "asset.thumbnail.screen.settings.android",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.settings.android.png",
+    "metadata": {
+      "platform": "android",
+      "resolution": "390x844",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.settings.ios": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "9a2bbd45976d81e84e9e59f054b4e6f6348ad0659d7925db20fb6affa9dbd0d8",
+    "id": "asset.thumbnail.screen.settings.ios",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.settings.ios.png",
+    "metadata": {
+      "platform": "ios",
+      "resolution": "390x844",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  },
+  "asset.thumbnail.screen.settings.web": {
+    "buildId": "build_verify",
+    "captureSource": "synthetic-preview",
+    "hash": "498b50e54899c0bc805eaf76376e6336e5040afc5819632cce69e55801c37846",
+    "id": "asset.thumbnail.screen.settings.web",
+    "kind": "thumbnail",
+    "localPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify/thumbnails/screen.settings.web.png",
+    "metadata": {
+      "platform": "web",
+      "resolution": "1440x1024",
+      "screenId": "screen.settings",
+      "timestamp": "2026-03-29T00:59:31.503Z",
+      "variant": "default"
+    },
+    "projectId": "sundry-atlas-demo",
+    "status": "local-only"
+  }
+}

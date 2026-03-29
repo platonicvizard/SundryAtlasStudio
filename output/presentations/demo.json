@@ -1,0 +1,43 @@
+{
+  "assetIds": [
+    "asset.audio.demo.screen.dashboard",
+    "asset.audio.demo.screen.home",
+    "asset.clip.flow.dashboard.android",
+    "asset.clip.flow.dashboard.ios",
+    "asset.clip.flow.dashboard.web",
+    "asset.clip.flow.home.android",
+    "asset.clip.flow.home.ios",
+    "asset.clip.flow.home.web",
+    "asset.screenshot.screen.dashboard.android",
+    "asset.screenshot.screen.dashboard.ios",
+    "asset.screenshot.screen.dashboard.web",
+    "asset.screenshot.screen.home.android",
+    "asset.screenshot.screen.home.ios",
+    "asset.screenshot.screen.home.web",
+    "asset.thumbnail.screen.dashboard.android",
+    "asset.thumbnail.screen.dashboard.ios",
+    "asset.thumbnail.screen.dashboard.web",
+    "asset.thumbnail.screen.home.android",
+    "asset.thumbnail.screen.home.ios",
+    "asset.thumbnail.screen.home.web"
+  ],
+  "buildId": "build_verify",
+  "flowIds": [
+    "flow.dashboard",
+    "flow.home"
+  ],
+  "generatedAt": "2026-03-29T01:02:29.084Z",
+  "id": "presentation.demo",
+  "narrationIds": [
+    "narration.demo.flow.dashboard",
+    "narration.demo.flow.home",
+    "narration.demo.screen.dashboard",
+    "narration.demo.screen.home"
+  ],
+  "projectId": "sundry-atlas-demo",
+  "screenIds": [
+    "screen.home",
+    "screen.dashboard"
+  ],
+  "variant": "demo"
+}

@@ -1,0 +1,53 @@
+{
+  "action.auth.login.need.help": {
+    "id": "action.auth.login.need.help",
+    "kind": "cta",
+    "label": "Need help",
+    "screenId": "screen.auth.login",
+    "sourcePath": "app/auth/login.tsx",
+    "status": "local-only",
+    "targetTransitionIds": []
+  },
+  "action.auth.login.submit.credentials": {
+    "id": "action.auth.login.submit.credentials",
+    "kind": "submit",
+    "label": "Submit credentials",
+    "screenId": "screen.auth.login",
+    "sourcePath": "app/auth/login.tsx",
+    "status": "local-only",
+    "targetTransitionIds": []
+  },
+  "action.dashboard.open.activity.modal": {
+    "id": "action.dashboard.open.activity.modal",
+    "kind": "cta",
+    "label": "Open activity modal",
+    "screenId": "screen.dashboard",
+    "sourcePath": "app/dashboard.tsx",
+    "status": "local-only",
+    "targetTransitionIds": [
+      "transition.dashboard.auth.login.2"
+    ]
+  },
+  "action.dashboard.review.positions": {
+    "id": "action.dashboard.review.positions",
+    "kind": "cta",
+    "label": "Review positions",
+    "screenId": "screen.dashboard",
+    "sourcePath": "app/dashboard.tsx",
+    "status": "local-only",
+    "targetTransitionIds": [
+      "transition.dashboard.settings.1"
+    ]
+  },
+  "action.home.open.dashboard": {
+    "id": "action.home.open.dashboard",
+    "kind": "cta",
+    "label": "Open dashboard",
+    "screenId": "screen.home",
+    "sourcePath": "app/index.tsx",
+    "status": "local-only",
+    "targetTransitionIds": [
+      "transition.home.auth.login.1"
+    ]
+  }
+}

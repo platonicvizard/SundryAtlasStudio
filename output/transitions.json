@@ -1,0 +1,45 @@
+{
+  "transition.dashboard.auth.login.2": {
+    "actionId": "action.dashboard.open.activity.modal",
+    "fromScreenId": "screen.dashboard",
+    "id": "transition.dashboard.auth.login.2",
+    "kind": "navigate",
+    "routeTarget": "/auth/login",
+    "status": "local-only",
+    "toScreenId": "screen.auth.login"
+  },
+  "transition.dashboard.settings.1": {
+    "actionId": "action.dashboard.review.positions",
+    "fromScreenId": "screen.dashboard",
+    "id": "transition.dashboard.settings.1",
+    "kind": "navigate",
+    "routeTarget": "/settings",
+    "status": "local-only",
+    "toScreenId": "screen.settings"
+  },
+  "transition.home.auth.login.1": {
+    "actionId": "action.home.open.dashboard",
+    "fromScreenId": "screen.home",
+    "id": "transition.home.auth.login.1",
+    "kind": "navigate",
+    "routeTarget": "/auth/login",
+    "status": "local-only",
+    "toScreenId": "screen.auth.login"
+  },
+  "transition.home.dashboard.2": {
+    "fromScreenId": "screen.home",
+    "id": "transition.home.dashboard.2",
+    "kind": "navigate",
+    "routeTarget": "/dashboard",
+    "status": "local-only",
+    "toScreenId": "screen.dashboard"
+  },
+  "transition.settings.dashboard.1": {
+    "fromScreenId": "screen.settings",
+    "id": "transition.settings.dashboard.1",
+    "kind": "navigate",
+    "routeTarget": "/dashboard",
+    "status": "local-only",
+    "toScreenId": "screen.dashboard"
+  }
+}

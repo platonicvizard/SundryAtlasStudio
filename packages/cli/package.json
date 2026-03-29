@@ -1,0 +1,16 @@
+{
+  "name": "@appwalk/cli",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "appwalk": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@appwalk/core": "file:../core",
+    "commander": "^14.0.1"
+  }
+}

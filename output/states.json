@@ -1,0 +1,50 @@
+{
+  "state.auth.login.default": {
+    "description": "Auth Login default visible state",
+    "id": "state.auth.login.default",
+    "name": "default",
+    "screenId": "screen.auth.login",
+    "status": "local-only",
+    "type": "default"
+  },
+  "state.auth.login.inputs": {
+    "description": "Auth Login form interaction state",
+    "id": "state.auth.login.inputs",
+    "name": "inputs",
+    "screenId": "screen.auth.login",
+    "status": "local-only",
+    "type": "form"
+  },
+  "state.auth.login.primary": {
+    "description": "Auth Login form interaction state",
+    "id": "state.auth.login.primary",
+    "name": "primary",
+    "screenId": "screen.auth.login",
+    "status": "local-only",
+    "type": "form"
+  },
+  "state.dashboard.default": {
+    "description": "Dashboard default visible state",
+    "id": "state.dashboard.default",
+    "name": "default",
+    "screenId": "screen.dashboard",
+    "status": "local-only",
+    "type": "default"
+  },
+  "state.home.default": {
+    "description": "Home default visible state",
+    "id": "state.home.default",
+    "name": "default",
+    "screenId": "screen.home",
+    "status": "local-only",
+    "type": "default"
+  },
+  "state.settings.default": {
+    "description": "Settings default visible state",
+    "id": "state.settings.default",
+    "name": "default",
+    "screenId": "screen.settings",
+    "status": "local-only",
+    "type": "default"
+  }
+}

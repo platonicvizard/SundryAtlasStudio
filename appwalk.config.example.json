@@ -1,0 +1,53 @@
+{
+  "projectId": "sundry-finance",
+  "projectName": "Sundry Finance",
+  "mode": "hybrid",
+  "targets": {
+    "projectRoot": "./fixtures/demo-app",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ]
+  },
+  "firebase": {
+    "projectId": "my-project",
+    "storageBucket": "my-project.appspot.com",
+    "region": "us-central1",
+    "metadataCollections": {
+      "projects": "walkthroughProjects",
+      "screens": "screens",
+      "flows": "flows",
+      "assets": "assets"
+    }
+  },
+  "capture": {
+    "desktopViewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "mobileViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "baseUrl": "",
+    "routePrefix": "",
+    "artifactsDir": "output",
+    "syntheticFallback": true
+  },
+  "narration": {
+    "provider": "template",
+    "voice": "Samantha",
+    "audioFormat": "aiff"
+  },
+  "sync": {
+    "resumeUploads": true,
+    "dedupeByHash": true,
+    "uploadConcurrency": 4
+  }
+}
