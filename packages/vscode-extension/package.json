@@ -1,6 +1,6 @@
 {
-  "name": "appwalk-vscode",
-  "displayName": "AppWalk",
+  "name": "sundry-atlas-studio-vscode",
+  "displayName": "SundryAtlasStudio",
   "version": "0.1.0",
   "publisher": "sundry",
   "main": "dist/extension.js",
@@ -19,38 +19,38 @@
     "commands": [
       {
         "command": "appwalk.scanProject",
-        "title": "AppWalk: Scan Project"
+        "title": "SundryAtlasStudio: Scan Project"
       },
       {
         "command": "appwalk.captureScreens",
-        "title": "AppWalk: Capture Screens"
+        "title": "SundryAtlasStudio: Capture Screens"
       },
       {
         "command": "appwalk.generateNarration",
-        "title": "AppWalk: Generate Narration"
+        "title": "SundryAtlasStudio: Generate Narration"
       },
       {
         "command": "appwalk.uploadToFirebase",
-        "title": "AppWalk: Upload Walkthrough to Firebase"
+        "title": "SundryAtlasStudio: Upload Walkthrough to Firebase"
       },
       {
         "command": "appwalk.previewSyncStatus",
-        "title": "AppWalk: Preview Firebase Sync Status"
+        "title": "SundryAtlasStudio: Preview Firebase Sync Status"
       },
       {
         "command": "appwalk.previewStoryboard",
-        "title": "AppWalk: Preview Storyboard"
+        "title": "SundryAtlasStudio: Preview Storyboard"
       },
       {
         "command": "appwalk.switchBuildVersion",
-        "title": "AppWalk: Switch Build Version"
+        "title": "SundryAtlasStudio: Switch Build Version"
       }
     ],
     "views": {
       "explorer": [
         {
           "id": "appwalkExplorer",
-          "name": "AppWalk"
+          "name": "SundryAtlasStudio"
         }
       ]
     }

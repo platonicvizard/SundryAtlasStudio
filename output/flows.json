@@ -49,7 +49,7 @@
   },
   "flow.settings": {
     "id": "flow.settings",
-    "name": "Settings",
+    "name": "settings",
     "narrationVariants": [
       "qa",
       "demo",

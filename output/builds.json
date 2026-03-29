@@ -1,22 +1,23 @@
 {
-  "build_verify": {
+  "build_rename": {
     "assetStatus": "local-only",
-    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify",
+    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_rename",
     "captureStatus": "local-only",
     "environment": "development",
     "exportRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output",
     "framework": "expo-router",
-    "id": "build_verify",
+    "gitCommit": "4857f1edf995ce1b21d2c18a65b87b4c8b18b368",
+    "id": "build_rename",
     "narrationStatus": "local-only",
     "platformTargets": [
       "web",
       "ios",
       "android"
     ],
-    "projectId": "sundry-atlas-demo",
+    "projectId": "sundry-atlas-studio",
     "routingType": "file-system",
     "syncMode": "local-only",
-    "timestamp": "2026-03-29T00:59:31.503Z",
+    "timestamp": "2026-03-29T01:23:24.476Z",
     "variantCoverage": [
       "qa",
       "demo",

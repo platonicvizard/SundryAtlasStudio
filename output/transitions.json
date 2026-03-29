@@ -27,6 +27,7 @@
     "toScreenId": "screen.auth.login"
   },
   "transition.home.dashboard.2": {
+    "actionId": "action.home.dashboard",
     "fromScreenId": "screen.home",
     "id": "transition.home.dashboard.2",
     "kind": "navigate",
@@ -35,6 +36,7 @@
     "toScreenId": "screen.dashboard"
   },
   "transition.settings.dashboard.1": {
+    "actionId": "action.settings.dashboard",
     "fromScreenId": "screen.settings",
     "id": "transition.settings.dashboard.1",
     "kind": "navigate",

@@ -1,6 +1,6 @@
-# AppWalk
+# SundryAtlasStudio
 
-AppWalk is a production-oriented walkthrough capture pipeline for React Native and web applications. This repository ships three integrated surfaces:
+SundryAtlasStudio is a production-oriented walkthrough capture pipeline for React Native and web applications. This repository ships three integrated surfaces:
 
 - a shared TypeScript core
 - a Node CLI exposed as `appwalk`
@@ -61,7 +61,7 @@ Storage object prefixes:
 - `walkthroughs/{projectId}/{buildId}/clips/`
 - `walkthroughs/{projectId}/{buildId}/thumbnails/`
 
-AppWalk keeps `output/` authoritative. Firebase is a sync target, not the only source of truth.
+SundryAtlasStudio keeps `output/` authoritative. Firebase is a sync target, not the only source of truth.
 
 Supported modes:
 
@@ -112,7 +112,7 @@ Environment variables are also supported. See [`.env.example`](/Users/lisandroma
 
 ## Firebase setup
 
-AppWalk supports Firebase connection metadata from:
+SundryAtlasStudio supports Firebase connection metadata from:
 
 - `appwalk.config.json`
 - `.env`
@@ -183,13 +183,13 @@ appwalk firebase upload --target /path/to/app --build-id build_2026_03_28_120000
 
 Commands:
 
-- `AppWalk: Scan Project`
-- `AppWalk: Capture Screens`
-- `AppWalk: Generate Narration`
-- `AppWalk: Upload Walkthrough to Firebase`
-- `AppWalk: Preview Firebase Sync Status`
-- `AppWalk: Preview Storyboard`
-- `AppWalk: Switch Build Version`
+- `SundryAtlasStudio: Scan Project`
+- `SundryAtlasStudio: Capture Screens`
+- `SundryAtlasStudio: Generate Narration`
+- `SundryAtlasStudio: Upload Walkthrough to Firebase`
+- `SundryAtlasStudio: Preview Firebase Sync Status`
+- `SundryAtlasStudio: Preview Storyboard`
+- `SundryAtlasStudio: Switch Build Version`
 
 Tree view groups:
 

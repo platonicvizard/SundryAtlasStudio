@@ -73,7 +73,8 @@
   },
   "screen.home": {
     "actionIds": [
-      "action.home.open.dashboard"
+      "action.home.open.dashboard",
+      "action.home.dashboard"
     ],
     "bottomSheetIds": [],
     "componentPath": "app/index.tsx",
@@ -104,7 +105,9 @@
     "validationSchemas": []
   },
   "screen.settings": {
-    "actionIds": [],
+    "actionIds": [
+      "action.settings.dashboard"
+    ],
     "bottomSheetIds": [],
     "componentPath": "src/screens/SettingsScreen.tsx",
     "ctaLabels": [],
@@ -118,7 +121,7 @@
       "ios",
       "android"
     ],
-    "route": "/Settings",
+    "route": "/settings",
     "sourceHash": "4f4cd5eee8c418f1cfd3bd1c848d5c02f92fd1211f018456628e71b701b2e832",
     "stateIds": [
       "state.settings.default"

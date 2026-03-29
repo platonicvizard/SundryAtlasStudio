@@ -39,6 +39,17 @@
       "transition.dashboard.settings.1"
     ]
   },
+  "action.home.dashboard": {
+    "id": "action.home.dashboard",
+    "kind": "navigate",
+    "label": "Go to Dashboard",
+    "screenId": "screen.home",
+    "sourcePath": "app/index.tsx",
+    "status": "local-only",
+    "targetTransitionIds": [
+      "transition.home.dashboard.2"
+    ]
+  },
   "action.home.open.dashboard": {
     "id": "action.home.open.dashboard",
     "kind": "cta",
@@ -48,6 +59,17 @@
     "status": "local-only",
     "targetTransitionIds": [
       "transition.home.auth.login.1"
+    ]
+  },
+  "action.settings.dashboard": {
+    "id": "action.settings.dashboard",
+    "kind": "navigate",
+    "label": "Go to Dashboard",
+    "screenId": "screen.settings",
+    "sourcePath": "src/screens/SettingsScreen.tsx",
+    "status": "local-only",
+    "targetTransitionIds": [
+      "transition.settings.dashboard.1"
     ]
   }
 }

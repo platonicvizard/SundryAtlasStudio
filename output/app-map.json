@@ -4,7 +4,9 @@
     "action.auth.login.submit.credentials",
     "action.dashboard.open.activity.modal",
     "action.dashboard.review.positions",
-    "action.home.open.dashboard"
+    "action.home.dashboard",
+    "action.home.open.dashboard",
+    "action.settings.dashboard"
   ],
   "assetIds": [
     "asset.audio.demo.screen.auth.login",
@@ -58,22 +60,23 @@
   ],
   "build": {
     "assetStatus": "local-only",
-    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_verify",
+    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_rename",
     "captureStatus": "local-only",
     "environment": "development",
     "exportRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output",
     "framework": "expo-router",
-    "id": "build_verify",
+    "gitCommit": "4857f1edf995ce1b21d2c18a65b87b4c8b18b368",
+    "id": "build_rename",
     "narrationStatus": "local-only",
     "platformTargets": [
       "web",
       "ios",
       "android"
     ],
-    "projectId": "sundry-atlas-demo",
+    "projectId": "sundry-atlas-studio",
     "routingType": "file-system",
     "syncMode": "local-only",
-    "timestamp": "2026-03-29T00:59:31.503Z",
+    "timestamp": "2026-03-29T01:23:24.476Z",
     "variantCoverage": [
       "qa",
       "demo",
@@ -113,11 +116,11 @@
     "narration.qa.screen.settings"
   ],
   "project": {
-    "createdAt": "2026-03-29T01:02:29.057Z",
+    "createdAt": "2026-03-29T01:24:22.168Z",
     "framework": "expo-router",
-    "id": "sundry-atlas-demo",
+    "id": "sundry-atlas-studio",
     "mode": "local-only",
-    "name": "Sundry Atlas Demo",
+    "name": "SundryAtlasStudio",
     "repoPath": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/fixtures/demo-app",
     "routingType": "file-system",
     "targets": [
@@ -125,7 +128,7 @@
       "ios",
       "android"
     ],
-    "updatedAt": "2026-03-29T01:02:29.058Z"
+    "updatedAt": "2026-03-29T01:24:22.169Z"
   },
   "screenIds": [
     "screen.auth.login",
@@ -142,7 +145,7 @@
     "state.settings.default"
   ],
   "summary": {
-    "actionCount": 5,
+    "actionCount": 7,
     "assetCount": 48,
     "flowCount": 4,
     "narrationCount": 24,

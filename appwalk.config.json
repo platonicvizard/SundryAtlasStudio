@@ -1,6 +1,6 @@
 {
-  "projectId": "sundry-atlas-demo",
-  "projectName": "Sundry Atlas Demo",
+  "projectId": "sundry-atlas-studio",
+  "projectName": "SundryAtlasStudio",
   "mode": "local-only",
   "outputDir": "output",
   "targets": {

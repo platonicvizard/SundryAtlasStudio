@@ -41,14 +41,14 @@
     "asset.thumbnail.screen.settings.ios",
     "asset.thumbnail.screen.settings.web"
   ],
-  "buildId": "build_verify",
+  "buildId": "build_rename",
   "flowIds": [
     "flow.auth",
     "flow.dashboard",
     "flow.home",
     "flow.settings"
   ],
-  "generatedAt": "2026-03-29T01:02:29.084Z",
+  "generatedAt": "2026-03-29T01:24:22.202Z",
   "id": "presentation.qa",
   "narrationIds": [
     "narration.qa.flow.auth",
@@ -60,7 +60,7 @@
     "narration.qa.screen.home",
     "narration.qa.screen.settings"
   ],
-  "projectId": "sundry-atlas-demo",
+  "projectId": "sundry-atlas-studio",
   "screenIds": [
     "screen.home",
     "screen.auth.login",

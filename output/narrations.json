@@ -1,6 +1,6 @@
 {
   "narration.demo.flow.auth": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.auth",
     "id": "narration.demo.flow.auth",
     "provider": "system-say",
@@ -9,7 +9,7 @@
     "variant": "demo"
   },
   "narration.demo.flow.dashboard": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.dashboard",
     "id": "narration.demo.flow.dashboard",
     "provider": "system-say",
@@ -18,7 +18,7 @@
     "variant": "demo"
   },
   "narration.demo.flow.home": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.home",
     "id": "narration.demo.flow.home",
     "provider": "system-say",
@@ -27,17 +27,17 @@
     "variant": "demo"
   },
   "narration.demo.flow.settings": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.settings",
     "id": "narration.demo.flow.settings",
     "provider": "system-say",
     "status": "local-only",
-    "text": "Settings flow covers Settings. There are 1 transitions mapped across 1 screens. Keep the narration concise and outcome-oriented for stakeholder demos.",
+    "text": "settings flow covers Settings. There are 1 transitions mapped across 1 screens. Keep the narration concise and outcome-oriented for stakeholder demos.",
     "variant": "demo"
   },
   "narration.demo.screen.auth.login": {
     "audioAssetId": "asset.audio.demo.screen.auth.login",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.demo.screen.auth.login",
     "provider": "system-say",
     "screenId": "screen.auth.login",
@@ -47,7 +47,7 @@
   },
   "narration.demo.screen.dashboard": {
     "audioAssetId": "asset.audio.demo.screen.dashboard",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.demo.screen.dashboard",
     "provider": "system-say",
     "screenId": "screen.dashboard",
@@ -57,26 +57,26 @@
   },
   "narration.demo.screen.home": {
     "audioAssetId": "asset.audio.demo.screen.home",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.demo.screen.home",
     "provider": "system-say",
     "screenId": "screen.home",
     "status": "local-only",
-    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard. Likely next transitions lead to Auth Login, Dashboard. Keep the narration concise and outcome-oriented for stakeholder demos.",
+    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard, Go to Dashboard. Likely next transitions lead to Auth Login, Dashboard. Keep the narration concise and outcome-oriented for stakeholder demos.",
     "variant": "demo"
   },
   "narration.demo.screen.settings": {
     "audioAssetId": "asset.audio.demo.screen.settings",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.demo.screen.settings",
     "provider": "system-say",
     "screenId": "screen.settings",
     "status": "local-only",
-    "text": "Settings is available at route /Settings. It belongs to the Settings flow. No primary CTA labels were detected in static analysis. Likely next transitions lead to Dashboard. Keep the narration concise and outcome-oriented for stakeholder demos.",
+    "text": "Settings is available at route /settings. It belongs to the settings flow. Primary actions include Go to Dashboard. Likely next transitions lead to Dashboard. Keep the narration concise and outcome-oriented for stakeholder demos.",
     "variant": "demo"
   },
   "narration.onboarding.flow.auth": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.auth",
     "id": "narration.onboarding.flow.auth",
     "provider": "system-say",
@@ -85,7 +85,7 @@
     "variant": "onboarding"
   },
   "narration.onboarding.flow.dashboard": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.dashboard",
     "id": "narration.onboarding.flow.dashboard",
     "provider": "system-say",
@@ -94,7 +94,7 @@
     "variant": "onboarding"
   },
   "narration.onboarding.flow.home": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.home",
     "id": "narration.onboarding.flow.home",
     "provider": "system-say",
@@ -103,17 +103,17 @@
     "variant": "onboarding"
   },
   "narration.onboarding.flow.settings": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.settings",
     "id": "narration.onboarding.flow.settings",
     "provider": "system-say",
     "status": "local-only",
-    "text": "Settings flow covers Settings. There are 1 transitions mapped across 1 screens. Explain the purpose of the screen and the next likely action for a new user.",
+    "text": "settings flow covers Settings. There are 1 transitions mapped across 1 screens. Explain the purpose of the screen and the next likely action for a new user.",
     "variant": "onboarding"
   },
   "narration.onboarding.screen.auth.login": {
     "audioAssetId": "asset.audio.onboarding.screen.auth.login",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.onboarding.screen.auth.login",
     "provider": "system-say",
     "screenId": "screen.auth.login",
@@ -123,7 +123,7 @@
   },
   "narration.onboarding.screen.dashboard": {
     "audioAssetId": "asset.audio.onboarding.screen.dashboard",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.onboarding.screen.dashboard",
     "provider": "system-say",
     "screenId": "screen.dashboard",
@@ -133,26 +133,26 @@
   },
   "narration.onboarding.screen.home": {
     "audioAssetId": "asset.audio.onboarding.screen.home",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.onboarding.screen.home",
     "provider": "system-say",
     "screenId": "screen.home",
     "status": "local-only",
-    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard. Likely next transitions lead to Auth Login, Dashboard. Explain the purpose of the screen and the next likely action for a new user.",
+    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard, Go to Dashboard. Likely next transitions lead to Auth Login, Dashboard. Explain the purpose of the screen and the next likely action for a new user.",
     "variant": "onboarding"
   },
   "narration.onboarding.screen.settings": {
     "audioAssetId": "asset.audio.onboarding.screen.settings",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.onboarding.screen.settings",
     "provider": "system-say",
     "screenId": "screen.settings",
     "status": "local-only",
-    "text": "Settings is available at route /Settings. It belongs to the Settings flow. No primary CTA labels were detected in static analysis. Likely next transitions lead to Dashboard. Explain the purpose of the screen and the next likely action for a new user.",
+    "text": "Settings is available at route /settings. It belongs to the settings flow. Primary actions include Go to Dashboard. Likely next transitions lead to Dashboard. Explain the purpose of the screen and the next likely action for a new user.",
     "variant": "onboarding"
   },
   "narration.qa.flow.auth": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.auth",
     "id": "narration.qa.flow.auth",
     "provider": "system-say",
@@ -161,7 +161,7 @@
     "variant": "qa"
   },
   "narration.qa.flow.dashboard": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.dashboard",
     "id": "narration.qa.flow.dashboard",
     "provider": "system-say",
@@ -170,7 +170,7 @@
     "variant": "qa"
   },
   "narration.qa.flow.home": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.home",
     "id": "narration.qa.flow.home",
     "provider": "system-say",
@@ -179,17 +179,17 @@
     "variant": "qa"
   },
   "narration.qa.flow.settings": {
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "flowId": "flow.settings",
     "id": "narration.qa.flow.settings",
     "provider": "system-say",
     "status": "local-only",
-    "text": "Settings flow covers Settings. There are 1 transitions mapped across 1 screens. Call out validation, branching, and edge-case controls.",
+    "text": "settings flow covers Settings. There are 1 transitions mapped across 1 screens. Call out validation, branching, and edge-case controls.",
     "variant": "qa"
   },
   "narration.qa.screen.auth.login": {
     "audioAssetId": "asset.audio.qa.screen.auth.login",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.qa.screen.auth.login",
     "provider": "system-say",
     "screenId": "screen.auth.login",
@@ -199,7 +199,7 @@
   },
   "narration.qa.screen.dashboard": {
     "audioAssetId": "asset.audio.qa.screen.dashboard",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.qa.screen.dashboard",
     "provider": "system-say",
     "screenId": "screen.dashboard",
@@ -209,22 +209,22 @@
   },
   "narration.qa.screen.home": {
     "audioAssetId": "asset.audio.qa.screen.home",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.qa.screen.home",
     "provider": "system-say",
     "screenId": "screen.home",
     "status": "local-only",
-    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard. Likely next transitions lead to Auth Login, Dashboard. Call out validation, branching, and edge-case controls.",
+    "text": "Home is available at route /. It belongs to the home flow. Primary actions include Open dashboard, Go to Dashboard. Likely next transitions lead to Auth Login, Dashboard. Call out validation, branching, and edge-case controls.",
     "variant": "qa"
   },
   "narration.qa.screen.settings": {
     "audioAssetId": "asset.audio.qa.screen.settings",
-    "buildId": "build_verify",
+    "buildId": "build_rename",
     "id": "narration.qa.screen.settings",
     "provider": "system-say",
     "screenId": "screen.settings",
     "status": "local-only",
-    "text": "Settings is available at route /Settings. It belongs to the Settings flow. No primary CTA labels were detected in static analysis. Likely next transitions lead to Dashboard. Call out validation, branching, and edge-case controls.",
+    "text": "Settings is available at route /settings. It belongs to the settings flow. Primary actions include Go to Dashboard. Likely next transitions lead to Dashboard. Call out validation, branching, and edge-case controls.",
     "variant": "qa"
   }
 }

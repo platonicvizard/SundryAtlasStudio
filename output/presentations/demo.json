@@ -21,12 +21,12 @@
     "asset.thumbnail.screen.home.ios",
     "asset.thumbnail.screen.home.web"
   ],
-  "buildId": "build_verify",
+  "buildId": "build_rename",
   "flowIds": [
     "flow.dashboard",
     "flow.home"
   ],
-  "generatedAt": "2026-03-29T01:02:29.084Z",
+  "generatedAt": "2026-03-29T01:24:22.203Z",
   "id": "presentation.demo",
   "narrationIds": [
     "narration.demo.flow.dashboard",
@@ -34,7 +34,7 @@
     "narration.demo.screen.dashboard",
     "narration.demo.screen.home"
   ],
-  "projectId": "sundry-atlas-demo",
+  "projectId": "sundry-atlas-studio",
   "screenIds": [
     "screen.home",
     "screen.dashboard"

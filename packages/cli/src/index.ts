@@ -136,7 +136,7 @@ commonOptions(program.command("doctor").description("Validate environment, confi
 
 const firebaseCommand = program.command("firebase").description("Firebase project and sync commands");
 
-commonOptions(firebaseCommand.command("init").description("Initialize AppWalk Firebase connection metadata")).action(
+commonOptions(firebaseCommand.command("init").description("Initialize SundryAtlasStudio Firebase connection metadata")).action(
   async (options: CommonCommandOptions) => {
     const savedPath = await firebaseInit({
       targetRoot: options.target,

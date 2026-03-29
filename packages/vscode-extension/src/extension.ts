@@ -30,7 +30,7 @@ class AppWalkNode extends vscode.TreeItem {
 async function workspaceRoot(): Promise<string> {
   const folder = vscode.workspace.workspaceFolders?.[0];
   if (!folder) {
-    throw new Error("Open a workspace folder to use AppWalk.");
+    throw new Error("Open a workspace folder to use SundryAtlasStudio.");
   }
   return folder.uri.fsPath;
 }
@@ -238,28 +238,28 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
   context.subscriptions.push(
     vscode.commands.registerCommand("appwalk.scanProject", async () => {
       const root = await workspaceRoot();
-      await withProgress("AppWalk: scanning project", async () => {
+      await withProgress("SundryAtlasStudio: scanning project", async () => {
         await scanWalkthrough({ targetRoot: root });
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.captureScreens", async () => {
       const root = await workspaceRoot();
-      await withProgress("AppWalk: capturing screens", async () => {
+      await withProgress("SundryAtlasStudio: capturing screens", async () => {
         await captureWalkthrough({ targetRoot: root });
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.generateNarration", async () => {
       const root = await workspaceRoot();
-      await withProgress("AppWalk: generating narration", async () => {
+      await withProgress("SundryAtlasStudio: generating narration", async () => {
         await narrateWalkthrough({ targetRoot: root });
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.uploadToFirebase", async () => {
       const root = await workspaceRoot();
-      await withProgress("AppWalk: uploading to Firebase", async () => {
+      await withProgress("SundryAtlasStudio: uploading to Firebase", async () => {
         await firebaseUpload({ targetRoot: root });
       });
       await provider.refresh(root);
@@ -286,7 +286,7 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
       const root = await workspaceRoot();
       const builds = await provider.getBuildOptions(root);
       const selected = await vscode.window.showQuickPick(builds, {
-        title: "Select AppWalk build"
+        title: "Select SundryAtlasStudio build"
       });
       if (selected) {
         await provider.setBuild(root, selected);
