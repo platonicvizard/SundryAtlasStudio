@@ -1,3 +1,5 @@
+import { mkdtemp, mkdir, rm, writeFile } from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { loadAppWalkConfig } from "../src/config";
@@ -151,5 +153,68 @@ describe("project scanner", () => {
     expect(presentations.demo.assetIds).toContain("asset.audio.demo.screen.home");
     expect(presentations.demo.assetIds).not.toContain("asset.audio.qa.screen.home");
     expect(presentations.demo.narrationIds).toEqual(["narration.demo.screen.home"]);
+  });
+
+  it("ignores generic asset and component modules during screen detection", async () => {
+    const tempRoot = await mkdtemp(path.join(os.tmpdir(), "appwalk-scan-"));
+
+    try {
+      await mkdir(path.join(tempRoot, "src", "screens"), { recursive: true });
+      await mkdir(path.join(tempRoot, "src", "features", "auth"), { recursive: true });
+      await mkdir(path.join(tempRoot, "src", "components"), { recursive: true });
+      await mkdir(path.join(tempRoot, "assets", "icons"), { recursive: true });
+
+      await writeFile(
+        path.join(tempRoot, "package.json"),
+        JSON.stringify(
+          {
+            name: "mixed-app",
+            private: true,
+            dependencies: {
+              "react-router-dom": "^7.0.0"
+            }
+          },
+          null,
+          2
+        )
+      );
+      await writeFile(
+        path.join(tempRoot, "src", "screens", "HomeScreen.tsx"),
+        "export default function HomeScreen() { return null; }\n"
+      );
+      await writeFile(
+        path.join(tempRoot, "src", "features", "auth", "LoginScreen.tsx"),
+        "export default function LoginScreen() { return null; }\n"
+      );
+      await writeFile(
+        path.join(tempRoot, "src", "components", "ProfileCard.tsx"),
+        "export default function ProfileCard() { return null; }\n"
+      );
+      await writeFile(
+        path.join(tempRoot, "assets", "icons", "Gradient.tsx"),
+        "export default function Gradient() { return null; }\n"
+      );
+
+      const config = await loadAppWalkConfig({
+        cwd: workspaceRoot,
+        targetRoot: tempRoot
+      });
+      const repoMetadata = await detectRepositoryMetadata(config);
+      const context = await createBuildContext(config, {
+        cwd: workspaceRoot,
+        buildId: "build_test_screen_filters",
+        repoMetadata
+      });
+
+      const graph = await scanProjectGraph(context, createLogger(false));
+      const componentPaths = Object.values(graph.screens).map((screen) => screen.componentPath).sort();
+
+      expect(componentPaths).toEqual([
+        "src/features/auth/LoginScreen.tsx",
+        "src/screens/HomeScreen.tsx"
+      ]);
+    } finally {
+      await rm(tempRoot, { recursive: true, force: true });
+    }
   });
 });

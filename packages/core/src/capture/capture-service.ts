@@ -37,15 +37,23 @@ function startServer(command: string, cwd: string): ChildProcess {
 async function resolveLiveCapture(
   context: AppWalkBuildContext,
   logger: Logger
-): Promise<{ cleanup?: () => void; liveReady: boolean }> {
+): Promise<{ cleanup?: () => void; liveReady: boolean; reason?: string }> {
   const { baseUrl, startCommand, startCommandCwd, startCommandTimeoutMs } = context.config.capture;
   if (!baseUrl) {
-    return { liveReady: false };
+    return {
+      liveReady: false,
+      reason: "capture.baseUrl is not configured"
+    };
   }
 
   if (!startCommand) {
     const liveReady = await waitForUrl(baseUrl, startCommandTimeoutMs);
-    return { liveReady };
+    return {
+      liveReady,
+      reason: liveReady
+        ? undefined
+        : `capture.baseUrl ${baseUrl} was not reachable within ${startCommandTimeoutMs}ms`
+    };
   }
 
   logger.info("Starting capture server", { command: startCommand });
@@ -53,6 +61,9 @@ async function resolveLiveCapture(
   const liveReady = await waitForUrl(baseUrl, startCommandTimeoutMs);
   return {
     liveReady,
+    reason: liveReady
+      ? undefined
+      : `capture.startCommand completed without making ${baseUrl} reachable within ${startCommandTimeoutMs}ms`,
     cleanup: () => {
       child.kill();
     }
@@ -156,8 +167,23 @@ export async function captureBundleAssets(
   logger: Logger
 ): Promise<Record<string, AssetRecord>> {
   const assets: Record<string, AssetRecord> = { ...bundle.assets };
-  const { cleanup, liveReady } = await resolveLiveCapture(context, logger);
+  const { cleanup, liveReady, reason } = await resolveLiveCapture(context, logger);
   const storyboardRoot = path.join(context.buildRoot, "storyboard");
+  const hasWebScreens = Object.values(bundle.screens).some((screen) => screen.platformSupport.includes("web"));
+
+  if (!liveReady && hasWebScreens) {
+    if (!context.config.capture.syntheticFallback) {
+      throw new Error(
+        reason
+          ? `${reason}. Configure capture.baseUrl and optionally capture.startCommand, or enable capture.syntheticFallback.`
+          : "Live web capture is unavailable. Configure capture.baseUrl and optionally capture.startCommand, or enable capture.syntheticFallback."
+      );
+    }
+
+    logger.warn("Falling back to synthetic preview capture", {
+      reason: reason ?? "live capture unavailable"
+    });
+  }
 
   try {
     for (const screen of Object.values(bundle.screens).sort((left, right) => left.route.localeCompare(right.route))) {
@@ -183,6 +209,14 @@ export async function captureBundleAssets(
         }
 
         if (!(await exists(screenshotPath))) {
+          if (platform === "web" && !liveReady && !context.config.capture.syntheticFallback) {
+            throw new Error(
+              reason
+                ? `${reason}. Synthetic fallback is disabled for web capture.`
+                : "Live web capture is unavailable and synthetic fallback is disabled."
+            );
+          }
+
           const screenPageUrl = liveReady && platform === "web" && context.config.capture.baseUrl
             ? new URL(`${context.config.capture.routePrefix}${screen.route}`.replace(/\/+/g, "/"), context.config.capture.baseUrl).toString()
             : pathToFileURL(path.join(storyboardRoot, `${screen.id}.html`)).toString();

@@ -105,7 +105,12 @@ function normalizeRouteFromPath(relativePath: string): string {
   let route = relativePath
     .replace(/\.(tsx|ts|jsx|js)$/, "")
     .replace(/^app\//, "")
+    .replace(/^pages\//, "")
+    .replace(/^screens\//, "")
+    .replace(/^routes\//, "")
+    .replace(/^src\/app\//, "")
     .replace(/^src\/(?:screens|pages)\//, "")
+    .replace(/^src\/routes\//, "")
     .replace(/^src\//, "");
 
   route = route
@@ -256,17 +261,76 @@ function extractCandidateData(
   };
 }
 
+const EXCLUDED_SCREEN_SEGMENTS = new Set([
+  "__tests__",
+  "__mocks__",
+  "api",
+  "assets",
+  "components",
+  "constants",
+  "contexts",
+  "hooks",
+  "icons",
+  "lib",
+  "providers",
+  "services",
+  "styles",
+  "theme",
+  "types",
+  "ui",
+  "utils"
+]);
+
+function hasExcludedScreenSegment(relativePath: string): boolean {
+  const segments = relativePath.split("/").map((segment) => segment.toLowerCase());
+  return segments.some((segment) => EXCLUDED_SCREEN_SEGMENTS.has(segment));
+}
+
+function isFileSystemRoute(relativePath: string): boolean {
+  return /^(?:app|pages|src\/app|src\/pages)\//.test(relativePath);
+}
+
+function isExplicitScreenContainer(relativePath: string): boolean {
+  return /(?:^|\/)(?:screens|routes)(?:\/|$)/.test(relativePath);
+}
+
+function hasScreenLikeFileName(relativePath: string): boolean {
+  const extension = path.extname(relativePath);
+  const fileName = path.basename(relativePath, extension);
+  return /(?:Screen|Page|Route)$/i.test(fileName);
+}
+
+function hasScreenLikeDefaultExport(content: string): boolean {
+  return (
+    /export\s+default\s+function\s+[A-Z][A-Za-z0-9]*(?:Screen|Page|Route)\b/.test(content) ||
+    (/const\s+[A-Z][A-Za-z0-9]*(?:Screen|Page|Route)\s*=/.test(content) &&
+      /export\s+default\s+[A-Z][A-Za-z0-9]*(?:Screen|Page|Route)\b/.test(content)) ||
+    (/function\s+[A-Z][A-Za-z0-9]*(?:Screen|Page|Route)\b/.test(content) &&
+      /export\s+default\s+[A-Z][A-Za-z0-9]*(?:Screen|Page|Route)\b/.test(content))
+  );
+}
+
 function shouldTreatAsScreen(relativePath: string, content: string): boolean {
   if (/_layout\.(tsx|jsx|ts|js)$/.test(relativePath)) {
     return false;
   }
 
+  if (/\.(?:test|spec)\.(tsx|jsx|ts|js)$/.test(relativePath) || relativePath.endsWith(".d.ts")) {
+    return false;
+  }
+
+  if (hasExcludedScreenSegment(relativePath)) {
+    return false;
+  }
+
+  if (isFileSystemRoute(relativePath)) {
+    return true;
+  }
+
   return (
-    relativePath.startsWith("app/") ||
-    /(?:Screen|Page|Route)\.(tsx|jsx|ts|js)$/.test(relativePath) ||
-    relativePath.includes("/screens/") ||
-    relativePath.includes("/pages/") ||
-    /export\s+default/.test(content)
+    hasScreenLikeFileName(relativePath) ||
+    isExplicitScreenContainer(relativePath) ||
+    hasScreenLikeDefaultExport(content)
   );
 }
 

@@ -136,14 +136,9 @@ export interface LoadConfigOptions {
 
 export async function loadAppWalkConfig(options: LoadConfigOptions = {}): Promise<AppWalkConfig> {
   const cwd = path.resolve(options.cwd ?? process.cwd());
-  const targetRoot = path.resolve(options.targetRoot ?? cwd);
 
   loadEnv({ path: path.join(cwd, ".env"), quiet: true });
   loadEnv({ path: path.join(cwd, ".env.local"), override: true, quiet: true });
-  if (targetRoot !== cwd) {
-    loadEnv({ path: path.join(targetRoot, ".env"), override: false, quiet: true });
-    loadEnv({ path: path.join(targetRoot, ".env.local"), override: true, quiet: true });
-  }
 
   const defaultConfig = AppWalkConfigSchema.parse({});
   let merged: PartialConfig = defaultConfig;
@@ -151,7 +146,8 @@ export async function loadAppWalkConfig(options: LoadConfigOptions = {}): Promis
   const configFilePath =
     options.explicitConfigPath ??
     (await detectConfigFile(cwd)) ??
-    (await detectConfigFile(targetRoot));
+    (options.targetRoot ? await detectConfigFile(path.resolve(options.targetRoot)) : undefined);
+  const configBasePath = configFilePath ? path.dirname(configFilePath) : cwd;
 
   if (configFilePath) {
     const fileConfig = await readJsonFileIfExists<PartialConfig>(configFilePath);
@@ -161,8 +157,28 @@ export async function loadAppWalkConfig(options: LoadConfigOptions = {}): Promis
   }
 
   merged = mergeObjects(merged, await detectFirebaseFiles(cwd));
+  if (options.targetRoot) {
+    const explicitTargetRoot = path.resolve(options.targetRoot);
+    if (explicitTargetRoot !== cwd) {
+      merged = mergeObjects(merged, await detectFirebaseFiles(explicitTargetRoot));
+    }
+  }
+  merged = mergeObjects(merged, envConfig());
+
+  const configuredProjectRoot =
+    typeof (merged.targets as Record<string, unknown> | undefined)?.projectRoot === "string"
+      ? ((merged.targets as Record<string, unknown>).projectRoot as string)
+      : undefined;
+  const targetRoot = path.resolve(
+    options.targetRoot ??
+      (configuredProjectRoot
+        ? path.resolve(configBasePath, configuredProjectRoot)
+        : cwd)
+  );
+
   if (targetRoot !== cwd) {
-    merged = mergeObjects(merged, await detectFirebaseFiles(targetRoot));
+    loadEnv({ path: path.join(targetRoot, ".env"), override: false, quiet: true });
+    loadEnv({ path: path.join(targetRoot, ".env.local"), override: true, quiet: true });
   }
   merged = mergeObjects(merged, envConfig());
 

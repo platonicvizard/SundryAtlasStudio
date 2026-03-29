@@ -1,7 +1,13 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import * as vscode from "vscode";
-import type { FirebaseConnectionStatus, ManifestBundle } from "@appwalk/core";
+import {
+  APPWALK_CONFIG_NAMES,
+  type AppWalkConfig,
+  type FirebaseConnectionStatus,
+  loadAppWalkConfig,
+  type ManifestBundle
+} from "@appwalk/core";
 import {
   captureWalkthrough,
   firebaseStatus,
@@ -35,6 +41,106 @@ async function workspaceRoot(): Promise<string> {
   return folder.uri.fsPath;
 }
 
+function engineOptions(rootPath: string): { cwd: string } {
+  return { cwd: rootPath };
+}
+
+async function loadWorkspaceConfig(rootPath: string): Promise<AppWalkConfig> {
+  return await loadAppWalkConfig(engineOptions(rootPath));
+}
+
+async function openConfigFile(rootPath: string): Promise<void> {
+  for (const fileName of [...APPWALK_CONFIG_NAMES, "appwalk.config.example.json"]) {
+    const filePath = path.join(rootPath, fileName);
+    const content = await readFile(filePath, "utf8").catch(() => undefined);
+    if (content !== undefined) {
+      await vscode.window.showTextDocument(vscode.Uri.file(filePath));
+      return;
+    }
+  }
+
+  await vscode.window.showWarningMessage(
+    "No appwalk config file was found. Create appwalk.config.json and set capture.baseUrl for live browser capture."
+  );
+}
+
+async function confirmCaptureConfiguration(rootPath: string): Promise<AppWalkConfig | undefined> {
+  const config = await loadWorkspaceConfig(rootPath);
+  const targetsWeb = config.capture.platforms.includes("web") || config.targets.platforms.includes("web");
+  if (!targetsWeb) {
+    return config;
+  }
+
+  if (config.capture.baseUrl) {
+    return config;
+  }
+
+  const choice = await vscode.window.showWarningMessage(
+    "Live web capture is not configured. SundryAtlasStudio will capture the generated storyboard preview instead of your running app. Set capture.baseUrl and optionally capture.startCommand for real browser screenshots.",
+    { modal: true },
+    "Continue",
+    "Open Config"
+  );
+
+  if (choice === "Open Config") {
+    await openConfigFile(rootPath);
+    return undefined;
+  }
+
+  return choice === "Continue" ? config : undefined;
+}
+
+function summarizeScreenshotSources(bundle: ManifestBundle): Record<"live-app" | "synthetic-preview" | "native-adapter", number> {
+  const counts: Record<"live-app" | "synthetic-preview" | "native-adapter", number> = {
+    "live-app": 0,
+    "synthetic-preview": 0,
+    "native-adapter": 0
+  };
+
+  for (const asset of Object.values(bundle.assets)) {
+    if (asset.kind !== "screenshot" || !asset.captureSource) {
+      continue;
+    }
+
+    counts[asset.captureSource] += 1;
+  }
+
+  return counts;
+}
+
+async function showCaptureResultMessage(rootPath: string, bundle: ManifestBundle, config: AppWalkConfig): Promise<void> {
+  const counts = summarizeScreenshotSources(bundle);
+  const liveCount = counts["live-app"];
+  const syntheticCount = counts["synthetic-preview"];
+  const nativeCount = counts["native-adapter"];
+
+  if (syntheticCount > 0 && liveCount === 0) {
+    const message = config.capture.baseUrl
+      ? `Live capture did not connect to ${config.capture.baseUrl}. SundryAtlasStudio saved ${syntheticCount} storyboard preview screenshot(s) instead.`
+      : `SundryAtlasStudio saved ${syntheticCount} storyboard preview screenshot(s) instead of live app screenshots. Configure capture.baseUrl and optionally capture.startCommand for real browser capture.`;
+    const choice = await vscode.window.showWarningMessage(message, "Open Config");
+    if (choice === "Open Config") {
+      await openConfigFile(rootPath);
+    }
+    return;
+  }
+
+  const parts: string[] = [];
+  if (liveCount > 0) {
+    parts.push(`${liveCount} live app screenshot(s)`);
+  }
+  if (nativeCount > 0) {
+    parts.push(`${nativeCount} native adapter screenshot(s)`);
+  }
+  if (syntheticCount > 0) {
+    parts.push(`${syntheticCount} storyboard fallback screenshot(s)`);
+  }
+
+  if (parts.length > 0) {
+    await vscode.window.showInformationMessage(`Capture complete: ${parts.join(", ")}.`);
+  }
+}
+
 async function loadLatestBuildId(rootPath: string): Promise<string | undefined> {
   const buildsRoot = path.join(rootPath, "output", "builds");
   const entries = await readdir(buildsRoot, { withFileTypes: true }).catch(() => []);
@@ -64,7 +170,7 @@ class AppWalkTreeProvider implements vscode.TreeDataProvider<AppWalkNode> {
 
   async refresh(rootPath: string): Promise<void> {
     this.bundle = await loadBundle(rootPath, this.selectedBuildId);
-    this.firebaseConnection = await firebaseStatus({ targetRoot: rootPath }).catch(() => undefined);
+    this.firebaseConnection = await firebaseStatus(engineOptions(rootPath)).catch(() => undefined);
     this.emitter.fire();
   }
 
@@ -185,8 +291,10 @@ class AppWalkTreeProvider implements vscode.TreeDataProvider<AppWalkNode> {
                 asset.id,
                 "asset",
                 vscode.TreeItemCollapsibleState.None,
-                asset.status,
-                asset.localPath
+                asset.captureSource ? `${asset.status} • ${asset.captureSource}` : asset.status,
+                asset.captureSource
+                  ? `${asset.localPath}\nsource: ${asset.captureSource}`
+                  : asset.localPath
               );
               return node;
             })
@@ -239,34 +347,40 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     vscode.commands.registerCommand("appwalk.scanProject", async () => {
       const root = await workspaceRoot();
       await withProgress("SundryAtlasStudio: scanning project", async () => {
-        await scanWalkthrough({ targetRoot: root });
+        await scanWalkthrough(engineOptions(root));
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.captureScreens", async () => {
       const root = await workspaceRoot();
-      await withProgress("SundryAtlasStudio: capturing screens", async () => {
-        await captureWalkthrough({ targetRoot: root });
+      const config = await confirmCaptureConfiguration(root);
+      if (!config) {
+        return;
+      }
+
+      const bundle = await withProgress("SundryAtlasStudio: capturing screens", async () => {
+        return await captureWalkthrough(engineOptions(root));
       });
       await provider.refresh(root);
+      await showCaptureResultMessage(root, bundle, config);
     }),
     vscode.commands.registerCommand("appwalk.generateNarration", async () => {
       const root = await workspaceRoot();
       await withProgress("SundryAtlasStudio: generating narration", async () => {
-        await narrateWalkthrough({ targetRoot: root });
+        await narrateWalkthrough(engineOptions(root));
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.uploadToFirebase", async () => {
       const root = await workspaceRoot();
       await withProgress("SundryAtlasStudio: uploading to Firebase", async () => {
-        await firebaseUpload({ targetRoot: root });
+        await firebaseUpload(engineOptions(root));
       });
       await provider.refresh(root);
     }),
     vscode.commands.registerCommand("appwalk.previewSyncStatus", async () => {
       const root = await workspaceRoot();
-      const status = await firebaseStatus({ targetRoot: root });
+      const status = await firebaseStatus(engineOptions(root));
       const message = [
         `connected=${status.connected}`,
         `projectId=${status.projectId ?? "n/a"}`,
@@ -278,7 +392,7 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     }),
     vscode.commands.registerCommand("appwalk.previewStoryboard", async () => {
       const root = await workspaceRoot();
-      const bundle = await renderWalkthrough({ targetRoot: root });
+      const bundle = await renderWalkthrough(engineOptions(root));
       const storyboardPath = path.join(root, "output", "builds", bundle.build.id, "storyboard", "index.html");
       await vscode.env.openExternal(vscode.Uri.file(storyboardPath));
     }),

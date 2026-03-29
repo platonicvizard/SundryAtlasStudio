@@ -35,8 +35,11 @@
       "ios",
       "android"
     ],
-    "baseUrl": "",
+    "baseUrl": "http://localhost:3000",
     "routePrefix": "",
+    "startCommand": "npm run dev",
+    "startCommandCwd": ".",
+    "startCommandTimeoutMs": 45000,
     "artifactsDir": "output",
     "syntheticFallback": true
   },

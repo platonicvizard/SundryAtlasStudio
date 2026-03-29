@@ -98,6 +98,9 @@ Minimal example:
     "desktopViewport": { "width": 1440, "height": 1024 },
     "mobileViewport": { "width": 390, "height": 844 },
     "platforms": ["web", "ios", "android"],
+    "baseUrl": "http://localhost:3000",
+    "startCommand": "npm run dev",
+    "startCommandCwd": ".",
     "syntheticFallback": true
   },
   "narration": {
@@ -191,6 +194,12 @@ Commands:
 - `SundryAtlasStudio: Preview Storyboard`
 - `SundryAtlasStudio: Switch Build Version`
 
+Live web capture behavior:
+
+- if `capture.baseUrl` is configured, SundryAtlasStudio targets the running app with Playwright
+- if `capture.startCommand` is also configured, the extension can start the dev server before capture
+- if no live app URL is configured, the extension warns that it will capture the generated storyboard preview instead
+
 Tree view groups:
 
 - screens
@@ -211,7 +220,9 @@ Each node shows one of:
 Web capture:
 
 - Playwright against a live `baseUrl` when configured
+- optional `startCommand` support so the extension or CLI can launch the dev server first
 - automatic synthetic HTML preview capture when no live app is available
+- set `syntheticFallback` to `false` if you want capture to fail instead of silently falling back
 
 Native capture:
 

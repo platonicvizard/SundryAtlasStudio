@@ -9,18 +9,6 @@
     "action.settings.dashboard"
   ],
   "assetIds": [
-    "asset.audio.demo.screen.auth.login",
-    "asset.audio.demo.screen.dashboard",
-    "asset.audio.demo.screen.home",
-    "asset.audio.demo.screen.settings",
-    "asset.audio.onboarding.screen.auth.login",
-    "asset.audio.onboarding.screen.dashboard",
-    "asset.audio.onboarding.screen.home",
-    "asset.audio.onboarding.screen.settings",
-    "asset.audio.qa.screen.auth.login",
-    "asset.audio.qa.screen.dashboard",
-    "asset.audio.qa.screen.home",
-    "asset.audio.qa.screen.settings",
     "asset.clip.flow.auth.android",
     "asset.clip.flow.auth.ios",
     "asset.clip.flow.auth.web",
@@ -60,13 +48,13 @@
   ],
   "build": {
     "assetStatus": "local-only",
-    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_rename",
+    "buildRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output/builds/build_capture_config_fix",
     "captureStatus": "local-only",
     "environment": "development",
     "exportRoot": "/Users/lisandromartinez/projects/SundryGroup/SundryAtlasStudio/output",
     "framework": "expo-router",
-    "gitCommit": "4857f1edf995ce1b21d2c18a65b87b4c8b18b368",
-    "id": "build_rename",
+    "gitCommit": "b04bbf974e775ff93f14d5778526ff264a25936f",
+    "id": "build_capture_config_fix",
     "narrationStatus": "local-only",
     "platformTargets": [
       "web",
@@ -76,7 +64,7 @@
     "projectId": "sundry-atlas-studio",
     "routingType": "file-system",
     "syncMode": "local-only",
-    "timestamp": "2026-03-29T01:23:24.476Z",
+    "timestamp": "2026-03-29T02:30:37.957Z",
     "variantCoverage": [
       "qa",
       "demo",
@@ -89,34 +77,9 @@
     "flow.home",
     "flow.settings"
   ],
-  "narrationIds": [
-    "narration.demo.flow.auth",
-    "narration.demo.flow.dashboard",
-    "narration.demo.flow.home",
-    "narration.demo.flow.settings",
-    "narration.demo.screen.auth.login",
-    "narration.demo.screen.dashboard",
-    "narration.demo.screen.home",
-    "narration.demo.screen.settings",
-    "narration.onboarding.flow.auth",
-    "narration.onboarding.flow.dashboard",
-    "narration.onboarding.flow.home",
-    "narration.onboarding.flow.settings",
-    "narration.onboarding.screen.auth.login",
-    "narration.onboarding.screen.dashboard",
-    "narration.onboarding.screen.home",
-    "narration.onboarding.screen.settings",
-    "narration.qa.flow.auth",
-    "narration.qa.flow.dashboard",
-    "narration.qa.flow.home",
-    "narration.qa.flow.settings",
-    "narration.qa.screen.auth.login",
-    "narration.qa.screen.dashboard",
-    "narration.qa.screen.home",
-    "narration.qa.screen.settings"
-  ],
+  "narrationIds": [],
   "project": {
-    "createdAt": "2026-03-29T01:24:22.168Z",
+    "createdAt": "2026-03-29T02:30:38.814Z",
     "framework": "expo-router",
     "id": "sundry-atlas-studio",
     "mode": "local-only",
@@ -128,7 +91,7 @@
       "ios",
       "android"
     ],
-    "updatedAt": "2026-03-29T01:24:22.169Z"
+    "updatedAt": "2026-03-29T02:30:38.816Z"
   },
   "screenIds": [
     "screen.auth.login",
@@ -146,9 +109,9 @@
   ],
   "summary": {
     "actionCount": 7,
-    "assetCount": 48,
+    "assetCount": 36,
     "flowCount": 4,
-    "narrationCount": 24,
+    "narrationCount": 0,
     "screenCount": 4,
     "stateCount": 6,
     "transitionCount": 5
